@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>มาง้ออะ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&family=Prompt:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Soft pastel floating background accents (generated transparent PNGs only, zero emojis) -->
+  <div class="ambient-layer" id="ambientLayer" aria-hidden="true"></div>
+
+  <!-- Floating pop-up apology messages layer & celebration particles layer -->
+  <div class="pop-layer" id="popLayer" aria-hidden="true"></div>
+  <div class="particle-layer" id="particleLayer" aria-hidden="true"></div>
+
+  <main class="stage" id="stage">
+    <!-- ==================== APOLOGY VIEW ==================== -->
+    <section class="view view-apology is-active" id="apologyView" aria-label="หน้ามาง้อ">
+      <!-- Dynamic speech bubble above the cat -->
+      <div class="speech-wrap" aria-live="polite">
+        <div class="speech-bubble" id="speechBubble">
+          <img class="speech-icon" id="speechIcon" src="./assets/mini-rose.png" alt="" />
+          <span class="speech-text" id="speechText">รับดอกไม้เค้าหน่อยน้าา</span>
+        </div>
+      </div>
+
+      <!-- Centerpiece transparent cat holding a rose (no box background) -->
+      <div class="cat-stage" id="catStage">
+        <div class="cat-soft-glow" aria-hidden="true"></div>
+        <div class="cat-frame-holder">
+          <img
+            id="catRoseImg"
+            class="cat-img is-visible"
+            src="./assets/cat-rose.png"
+            alt="แมวน้อยถือดอกกุหลาบมาง้อ"
+            draggable="false"
+          />
+          <img
+            id="catPleadImg"
+            class="cat-img"
+            src="./assets/cat-pleading.png"
+            alt="แมวน้อยทำตาอ้อนถือดอกกุหลาบ"
+            draggable="false"
+          />
+        </div>
+      </div>
+
+      <!-- Main heading -->
+      <div class="title-row">
+        <img class="title-accent left" src="./assets/heart-pink.png" alt="" aria-hidden="true" />
+        <h1 class="main-title">มาง้ออะ</h1>
+        <img class="title-accent right" src="./assets/heart-pink.png" alt="" aria-hidden="true" />
+      </div>
+
+      <!-- Action buttons -->
+      <div class="button-row" id="buttonRow">
+        <button type="button" class="btn btn-forgive" id="btnForgive">
+          <img class="btn-icon" src="./assets/heart-pink.png" alt="" aria-hidden="true" />
+          <span>โอเค หายงอนก็ได้!</span>
+        </button>
+
+        <button type="button" class="btn btn-mad" id="btnMad">
+          <span>ไม่หาย!</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== CELEBRATION VIEW ==================== -->
+    <section class="view view-happy" id="happyView" aria-label="หน้าหายงอนแล้ว" hidden>
+      <!-- Multi-frame GIF-like happy jumping cat with hearts -->
+      <div class="happy-cat-stage" id="happyCatStage">
+        <div class="happy-glow" aria-hidden="true"></div>
+        <div class="happy-gif-box" id="happyGifBox" aria-label="แมวน้อยกระโดดดีใจมีหัวใจรอบตัว">
+          <img class="happy-frame is-showing" src="./assets/cat-happy-1.png" alt="แมวน้อยดีใจ เฟรมที่ 1" draggable="false" />
+          <img class="happy-frame" src="./assets/cat-happy-2.png" alt="แมวน้อยกระโดดดีใจ เฟรมที่ 2" draggable="false" />
+          <img class="happy-frame" src="./assets/cat-happy-3.png" alt="แมวน้อยกระโดดดีใจสุดขีด เฟรมที่ 3" draggable="false" />
+          <img class="happy-frame" src="./assets/cat-happy-4.png" alt="แมวน้อยอ้าแขนกอดดีใจ เฟรมที่ 4" draggable="false" />
+        </div>
+      </div>
+
+      <div class="happy-title-row">
+        <img class="happy-accent" src="./assets/sparkle-star.png" alt="" aria-hidden="true" />
+        <h1 class="happy-title">เย้!! หายงอนแล้ววว</h1>
+        <img class="happy-accent" src="./assets/sparkle-star.png" alt="" aria-hidden="true" />
+      </div>
+
+      <p class="happy-subtitle">ขอบคุณน้าาคนน่ารัก น่ารักที่สุดดด</p>
+
+      <div class="happy-actions">
+        <button type="button" class="btn btn-forgive btn-love-more" id="btnMoreHearts">
+          <img class="btn-icon" src="./assets/heart-red.png" alt="" aria-hidden="true" />
+          <span>ส่งหัวใจ!!!!</span>
+        </button>
+        <button type="button" class="btn-replay" id="btnReplay">
+          ดูตอนมาง้ออออ
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
